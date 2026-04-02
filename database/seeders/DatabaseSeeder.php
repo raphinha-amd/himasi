@@ -16,11 +16,11 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         User::create([
-            'name' => env('ADMIN_NAME'),
-            'email' => env('ADMIN_EMAIL'),
-            'password' => bcrypt(env('ADMIN_PASSWORD')),
-            'role' => env('ADMIN_ROLE'),
-            'phone' => env('ADMIN_PHONE'),
+            'name' => 'admin',
+            'email' => 'admin@email.com',
+            'password' => bcrypt('admin123'),
+            // 'role' => 'admin',
+            // 'phone' => '081234567890',
         ]);
     }
 }

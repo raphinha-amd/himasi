@@ -64,7 +64,7 @@ class AdminPanelProvider extends PanelProvider
             ])
             ->authMiddleware([
                 Authenticate::class,
-            ])
-            ->Middleware([AdminOnly::class]);
+            ]);
+        // ->Middleware([AdminOnly::class]);
     }
 }
