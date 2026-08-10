@@ -93,9 +93,9 @@
                     class="absolute -inset-4 bg-green-100/50 rounded-[2rem] scale-95 group-hover:scale-100 transition-transform duration-500 -z-10">
                 </div>
 
-                <img src="{{ asset('storage/' . $organization->logo) }}"
+                <img src="{{ asset('asset/sibernetika.png') }}"
                     class="w-full xl:h-[500px] h-72 rounded-[1.5rem] object-cover shadow-2xl transition-all duration-500 group-hover:rotate-1"
-                    alt="Logo {{ $organization->name }}">
+                    alt="Logo sibernetika">
 
                 {{-- Badge Tahun/Angkatan (Opsional, contoh estetik) --}}
                 <div class="absolute -bottom-6 -right-6 bg-green-700 text-white p-6 rounded-2xl shadow-xl hidden xl:block">
@@ -118,7 +118,7 @@
                         data-aos-duration="1300">
                         <h1>Periode <br>
                             <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-500">
-                                {{ $organization->name }}
+                                Sibernetika
                             </span>
                         </h1>
                     </div>
@@ -127,7 +127,9 @@
                     <div class="prose prose-lg text-gray-600 leading-relaxed text-justify" data-aos="fade-up"
                         data-aos-duration="1600">
                         <div class="xl:line-clamp-6 line-clamp-none">
-                            {!! $organization->about !!}
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est dolores maxime iste voluptatum
+                            doloribus. Sint nesciunt facilis distinctio dicta tempore, provident recusandae quod excepturi
+                            odio non autem praesentium, labore optio.
 
                         </div>
                     </div>

@@ -18,7 +18,6 @@ return new class extends Migration
             $table->text('about');
             $table->text('vision');
             $table->text('mision');
-            $table->foreignId('organization_id')->constrained()->cascadeOnDelete();
             $table->timestamps();
         });
     }
